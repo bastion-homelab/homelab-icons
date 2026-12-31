@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2a4a"/>
+      <stop offset="1" stop-color="#0f1629"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8edf5"/>
+      <stop offset="1" stop-color="#b9c4d6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- antenna -->
+  <rect x="248" y="86" width="16" height="58" rx="8" fill="#b9c4d6"/>
+  <circle cx="256" cy="80" r="22" fill="#ff8a3d"/>
+  <circle cx="249" cy="73" r="7" fill="#ffd2b0"/>
+
+  <!-- ears -->
+  <rect x="84" y="226" width="40" height="96" rx="16" fill="#8f9bb3"/>
+  <rect x="388" y="226" width="40" height="96" rx="16" fill="#8f9bb3"/>
+
+  <!-- head -->
+  <rect x="112" y="140" width="288" height="256" rx="64" fill="url(#head)"/>
+
+  <!-- face screen -->
+  <rect x="146" y="184" width="220" height="168" rx="40" fill="#0f1629"/>
+
+  <!-- eyes -->
+  <circle cx="208" cy="250" r="26" fill="#3dd6ff"/>
+  <circle cx="304" cy="250" r="26" fill="#3dd6ff"/>
+  <circle cx="200" cy="242" r="8" fill="#e6faff"/>
+  <circle cx="296" cy="242" r="8" fill="#e6faff"/>
+
+  <!-- mouth: code brackets </> -->
+  <g fill="none" stroke="#3dd6ff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="224,300 208,314 224,328"/>
+    <line x1="266" y1="298" x2="246" y2="330"/>
+    <polyline points="288,300 304,314 288,328"/>
+  </g>
+
+  <!-- neck / shoulders -->
+  <rect x="216" y="396" width="80" height="30" fill="#8f9bb3"/>
+  <path d="M120 512 C120 450 170 420 256 420 C342 420 392 450 392 512 Z" fill="#ff8a3d"/>
+  <circle cx="256" cy="470" r="14" fill="#0f1629"/>
+
+  <!-- log lines badge (bottom-right) -->
+  <circle cx="436" cy="436" r="54" fill="#e8edf5" stroke="#0f1629" stroke-width="8"/>
+  <g stroke="#0f1629" stroke-width="8" stroke-linecap="round">
+    <line x1="411" y1="416" x2="411" y2="416"/>
+    <line x1="427" y1="416" x2="463" y2="416"/>
+    <line x1="411" y1="436" x2="411" y2="436"/>
+    <line x1="427" y1="436" x2="452" y2="436"/>
+    <line x1="411" y1="456" x2="411" y2="456"/>
+    <line x1="427" y1="456" x2="459" y2="456"/>
+  </g>
+</svg>
+
